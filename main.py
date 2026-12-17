@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Self-Incriminating Bug Lines entry: one bug-report subject line."""
+"""Self-Incriminating Bug Lines entry: one bug-report subject line.
+
+The reporter confesses twice in one breath: the password went in the
+username box on a shared call, and the password itself was Password123.
+"""
 
 import os
 import sys

@@ -12,6 +12,8 @@ LINE = (
 
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "/output"
+    if os.path.isdir(out):
+        out = os.path.join(out, "output.txt")
     with open(out, "w", encoding="utf-8") as fh:
         fh.write(LINE + "\n")
     os.chmod(out, 0o644)
